@@ -1,4 +1,4 @@
-# TP — Active Directory : création d'une unité d'organisation et application de GPO
+#  Active Directory : création d'une unité d'organisation et application de GPO
 
 ![Windows Server](https://img.shields.io/badge/Windows-Server-0078D4?logo=windows&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active%20Directory-Domaine-0078D4)
