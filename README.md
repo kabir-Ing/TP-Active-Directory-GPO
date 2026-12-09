@@ -128,6 +128,6 @@ Le rapport PDF original est disponible dans le dépôt :
 
 Projet réalisé dans le cadre d'un TP d'administration Active Directory en environnement de laboratoire.
 
-**Apprendre • Construire • Sécuriser • Progresser**
+**Analyser • Résoudre • Optimiser • Sécuriser**
 
-> Projet pédagogique réalisé en environnement de laboratoire LabTech.
+> Configuration réalisé dans un environnement de laboratoire..
