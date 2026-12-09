@@ -122,7 +122,7 @@ La mise en œuvre est vérifiée depuis les postes Windows 10 :
 
 Le rapport PDF original est disponible dans le dépôt :
 
-- [`documentation/rapport-original.pdf`](Rapport_Application Des GPO.pdf)
+- [Rapport — Application des GPO](Rapport_Application%20Des%20GPO.pdf)
 
 ## Auteur
 
